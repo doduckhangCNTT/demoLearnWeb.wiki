@@ -10,3 +10,5 @@ abc bcd
 ```
 `console.log("Hello")`
 [code](api/server/routes/courseRouter.ts)
+
+[Contribution guidelines for this project](docs/api/server/routes/courseRouter.ts)
